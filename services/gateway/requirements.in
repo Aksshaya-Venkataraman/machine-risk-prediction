@@ -2,7 +2,7 @@
 #   uv pip compile services/gateway/requirements.in --generate-hashes \
 #     --python-version 3.13 --python-platform x86_64-unknown-linux-gnu -o services/gateway/requirements.txt
 fastapi==0.165.0
-uvicorn==0.54.0
+uvicorn==0.55.0
 pydantic==2.14.4
 pydantic-settings==2.16.3
 email-validator==2.4.0
