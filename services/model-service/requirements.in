@@ -1,7 +1,7 @@
 # Direct dependencies of the model service. Regenerate the lock file with:
 #   uv pip compile services/model-service/requirements.in --generate-hashes \
 #     --python-version 3.13 --python-platform x86_64-unknown-linux-gnu -o services/model-service/requirements.txt
-fastapi==0.165.0
+fastapi==0.165.2
 uvicorn==0.54.0
 pydantic==2.14.4
 pydantic-settings==2.16.3
